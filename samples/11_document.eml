@@ -1,0 +1,21 @@
+From: sender@example.org
+To: student@example.org
+Subject: Meeting agenda
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============6317575891464282552=="
+
+--===============6317575891464282552==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Here is the meeting agenda.
+
+--===============6317575891464282552==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="agenda.pdf"
+MIME-Version: 1.0
+
+SU5FUlQgREVNT05TVFJBVElPTiBURVhUIE9OTFkuIE5vIGV4ZWN1dGFibGUgY29udGVudC4=
+
+--===============6317575891464282552==--

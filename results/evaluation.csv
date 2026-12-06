@@ -1,0 +1,13 @@
+file,label,score,risk,outcome,rules
+01_account_warning.eml,phishing,10,HIGH,TP,"urgency, credentials, threat, http_link, ip_link"
+02_prize.eml,phishing,4,ELEVATED,TP,"reward, short_link"
+03_disguised_link.eml,phishing,3,ELEVATED,TP,link_mismatch
+04_reply_mismatch.eml,phishing,5,ELEVATED,TP,"credentials, reply_mismatch"
+05_attachment.eml,phishing,3,ELEVATED,TP,risky_attachment
+06_french_request.eml,phishing,0,LOW,FN,
+07_meeting.eml,legitimate,0,LOW,TN,
+08_receipt.eml,legitimate,0,LOW,TN,
+09_urgent_meeting.eml,legitimate,2,LOW,TN,urgency
+10_reset_notice.eml,legitimate,0,LOW,TN,
+11_document.eml,legitimate,0,LOW,TN,
+12_awareness.eml,legitimate,5,ELEVATED,FP,"urgency, credentials"

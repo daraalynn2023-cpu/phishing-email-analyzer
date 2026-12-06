@@ -1,0 +1,26 @@
+test_attachment_body_not_scanned (test_analyzer.AnalyzerTests.test_attachment_body_not_scanned) ... ok
+test_attachment_is_not_executed (test_analyzer.AnalyzerTests.test_attachment_is_not_executed) ... ok
+test_benign (test_analyzer.AnalyzerTests.test_benign) ... ok
+test_cli_json_and_missing_file (test_analyzer.AnalyzerTests.test_cli_json_and_missing_file) ... ok
+test_credentials_and_urgency (test_analyzer.AnalyzerTests.test_credentials_and_urgency) ... ok
+test_empty_and_size_limit (test_analyzer.AnalyzerTests.test_empty_and_size_limit) ... ok
+test_encoded_subject (test_analyzer.AnalyzerTests.test_encoded_subject) ... ok
+test_french_phishing_missed_documented (test_analyzer.AnalyzerTests.test_french_phishing_missed_documented) ... ok
+test_headerless_text_and_malformed_url (test_analyzer.AnalyzerTests.test_headerless_text_and_malformed_url) ... ok
+test_html_link_mismatch (test_analyzer.AnalyzerTests.test_html_link_mismatch) ... ok
+test_ip_and_http (test_analyzer.AnalyzerTests.test_ip_and_http) ... ok
+test_ipv6 (test_analyzer.AnalyzerTests.test_ipv6) ... ok
+test_nested_email_attachment_not_scanned (test_analyzer.AnalyzerTests.test_nested_email_attachment_not_scanned) ... ok
+test_no_network_access (test_analyzer.AnalyzerTests.test_no_network_access) ... ok
+test_quoted_advice_false_positive_documented (test_analyzer.AnalyzerTests.test_quoted_advice_false_positive_documented) ... ok
+test_repeated_words_count_once (test_analyzer.AnalyzerTests.test_repeated_words_count_once) ... ok
+test_reply_domain_comparison (test_analyzer.AnalyzerTests.test_reply_domain_comparison) ... ok
+test_shortener (test_analyzer.AnalyzerTests.test_shortener) ... ok
+test_terminal_controls_escaped (test_analyzer.AnalyzerTests.test_terminal_controls_escaped) ... ok
+test_threshold_boundary (test_analyzer.AnalyzerTests.test_threshold_boundary) ... ok
+test_unknown_charset (test_analyzer.AnalyzerTests.test_unknown_charset) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.200s
+
+OK

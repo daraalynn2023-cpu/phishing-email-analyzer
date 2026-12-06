@@ -1,0 +1,9 @@
+From: sender@example.org
+To: student@example.org
+Subject: Password reset requested
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+If you requested a reset, open the official website directly. Otherwise ignor=
+e this message.

@@ -1,0 +1,8 @@
+From: sender@example.org
+To: student@example.org
+Subject: Urgent meeting update
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+The classroom changed. Please meet in room 200.

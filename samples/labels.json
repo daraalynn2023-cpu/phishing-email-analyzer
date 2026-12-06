@@ -1,0 +1,62 @@
+[
+  {
+    "file": "01_account_warning.eml",
+    "label": "phishing",
+    "scenario": "Synthetic account theft attempt using pressure and a documentation-only IP address."
+  },
+  {
+    "file": "02_prize.eml",
+    "label": "phishing",
+    "scenario": "Synthetic prize bait with a shortener. The tool never visits the URL."
+  },
+  {
+    "file": "03_disguised_link.eml",
+    "label": "phishing",
+    "scenario": "Synthetic HTML displayed-host mismatch."
+  },
+  {
+    "file": "04_reply_mismatch.eml",
+    "label": "phishing",
+    "scenario": "Synthetic credential request with a different Reply-To domain."
+  },
+  {
+    "file": "05_attachment.eml",
+    "label": "phishing",
+    "scenario": "Synthetic dangerous filename; attachment bytes are inert text, not malware."
+  },
+  {
+    "file": "06_french_request.eml",
+    "label": "phishing",
+    "scenario": "Synthetic French credential theft request, intended to expose the English-only limitation."
+  },
+  {
+    "file": "07_meeting.eml",
+    "label": "legitimate",
+    "scenario": "Ordinary meeting coordination."
+  },
+  {
+    "file": "08_receipt.eml",
+    "label": "legitimate",
+    "scenario": "Ordinary receipt with an HTTPS link."
+  },
+  {
+    "file": "09_urgent_meeting.eml",
+    "label": "legitimate",
+    "scenario": "Benign urgency alone should stay below the threshold."
+  },
+  {
+    "file": "10_reset_notice.eml",
+    "label": "legitimate",
+    "scenario": "Benign password-reset notice without the configured request phrases."
+  },
+  {
+    "file": "11_document.eml",
+    "label": "legitimate",
+    "scenario": "Benign PDF filename with inert text bytes; no real PDF is executed."
+  },
+  {
+    "file": "12_awareness.eml",
+    "label": "legitimate",
+    "scenario": "Benign advice containing a negated credential phrase, intended to expose a false positive."
+  }
+]

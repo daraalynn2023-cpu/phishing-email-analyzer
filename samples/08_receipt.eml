@@ -1,0 +1,8 @@
+From: sender@example.org
+To: student@example.org
+Subject: Your receipt
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thank you for your order. View it at https://shop.example/orders/123.

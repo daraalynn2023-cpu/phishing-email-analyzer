@@ -1,0 +1,52 @@
+Recorded environment: Linux, Python 3.12.16.
+Example commands are shown in Windows py-launcher syntax.
+
+COMMAND: py analyzer.py samples/01_account_warning.eml
+PHISHING EMAIL ANALYZER
+Subject: Urgent account warning
+Risk: HIGH | Score: 10
+Flagged for review: YES
+Findings:
+  +2 [urgency] Urgent wording asks the reader to act quickly.
+  +3 [credentials] The message contains a request-like phrase about accounts or sensitive information.
+  +2 [threat] The message threatens loss of access or another consequence.
+  +1 [http_link] An HTTP link lacks HTTPS transport encryption; HTTPS alone does not establish trust.
+  +2 [ip_link] A link uses an IP address instead of a named host.
+Warning signs only. LOW does not mean safe. No links were opened; no attachments were executed.
+
+COMMAND: py analyzer.py samples/07_meeting.eml
+PHISHING EMAIL ANALYZER
+Subject: Team meeting
+Risk: LOW | Score: 0
+Flagged for review: NO
+Findings:
+  No configured indicators matched.
+Warning signs only. LOW does not mean safe. No links were opened; no attachments were executed.
+
+COMMAND: py analyzer.py samples/03_disguised_link.eml
+PHISHING EMAIL ANALYZER
+Subject: Account document
+Risk: ELEVATED | Score: 3
+Flagged for review: YES
+Findings:
+  +3 [link_mismatch] A displayed URL points to a different hostname in the HTML link.
+Warning signs only. LOW does not mean safe. No links were opened; no attachments were executed.
+
+COMMAND: py analyzer.py samples/12_awareness.eml
+PHISHING EMAIL ANALYZER
+Subject: Urgent security reminder
+Risk: ELEVATED | Score: 5
+Flagged for review: YES
+Findings:
+  +2 [urgency] Urgent wording asks the reader to act quickly.
+  +3 [credentials] The message contains a request-like phrase about accounts or sensitive information.
+Warning signs only. LOW does not mean safe. No links were opened; no attachments were executed.
+
+COMMAND: py analyzer.py samples/06_french_request.eml
+PHISHING EMAIL ANALYZER
+Subject: V\xe9rification du compte
+Risk: LOW | Score: 0
+Flagged for review: NO
+Findings:
+  No configured indicators matched.
+Warning signs only. LOW does not mean safe. No links were opened; no attachments were executed.

@@ -1,0 +1,21 @@
+From: sender@example.org
+To: student@example.org
+Subject: Invoice document
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============5633945106412580900=="
+
+--===============5633945106412580900==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please review the attached invoice.
+
+--===============5633945106412580900==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invoice.pdf.exe"
+MIME-Version: 1.0
+
+SU5FUlQgREVNT05TVFJBVElPTiBURVhUIE9OTFkuIE5vIGV4ZWN1dGFibGUgY29udGVudC4=
+
+--===============5633945106412580900==--
